@@ -128,7 +128,7 @@ Access the API with the modified token, and the result shows me authenticated as
 
 ## Change to Case-Variant Email Address
 
-After reading some write-up ([0xbob]([https://0xb0b.gitbook.io/writeups/hack-smarter-labs/2026/incognito-travel](https://0xb0b.gitbook.io/writeups/hack-smarter-labs/2026/incognito-travel)) and [TheHuskyHacker]([https://www.youtube.com/watch?v=8Vsmpy0vUeA](https://youtu.be/8Vsmpy0vUeA?si=jmIFIOiGSdbpKaze))), I found that I can use `aws cognito-idp` to change the email of the current account to hijack the `cory` account. [Cobalt](https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguration) has a dedicated blog talking about this, but to sum up:
+After reading some write-up ([0xbob](https://0xb0b.gitbook.io/writeups/hack-smarter-labs/2026/incognito-travel) and [TheHuskyHacker](https://www.youtube.com/watch?v=8Vsmpy0vUeA)), I found that I can use `aws cognito-idp` to change the email of the current account to hijack the `cory` account. [Cobalt](https://www.cobalt.io/blog/full-account-takeover-via-aws-cognito-misconfiguration) has a dedicated blog talking about this, but to sum up:
 
 > When applications normalize email addresses (converting to lowercase), but Cognito stores them case-sensitively, an attacker can change their email to a case-variant of the victim's email (e.g., Victim@example.com instead of victim@example.com). When the application normalizes this email during lookup, it matches the victim's account.
 
