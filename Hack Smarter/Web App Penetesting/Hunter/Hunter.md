@@ -16,6 +16,12 @@ There are 301 unique usernames.
 301
 ```
 
+Also add the assigned IP to `/etc/hosts`.
+
+```bash
+10.1.81.169    hunter.hsm
+```
+
 ---
 
 ## Enumeration
