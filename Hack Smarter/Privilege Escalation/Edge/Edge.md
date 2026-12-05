@@ -639,7 +639,7 @@ Filling it with `svc_vdi` credentials will take us to the dashboard.
 
 I navigated through every page and found no credentials or clues, so I need to break out of the webpage.
 
-I need to somehow trigger an error or open up a link, just like in the [HTB Touch room]([https://securitywalay.com/blogs/htb-touch-writeup-from-kiosk-escape-to-system-season-12/](https://securitywalay.com/blogs/htb-touch-writeup-from-kiosk-escape-to-system-season-12/)).
+I need to somehow trigger an error or open up a link, just like in the [HTB Touch room](https://securitywalay.com/blogs/htb-touch-writeup-from-kiosk-escape-to-system-season-12/).
 
 ---
 
@@ -761,9 +761,9 @@ Mode                 LastWriteTime         Length Name
 
 ## Alternatives: Compromising `svc_vdi` (Dumping Edge Credentials)
 
-After watching [Tyler’s walkthrough]([https://www.youtube.com/watch?v=0MKSicDUy_8](https://www.youtube.com/watch?v=0MKSicDUy_8)), I learned that it is possible to dump the credentials stored in the Edge process memory.
+After watching [Tyler’s walkthrough](https://www.youtube.com/watch?v=0MKSicDUy_8), I learned that it is possible to dump the credentials stored in the Edge process memory.
 
-I clone a tool called [Edge-Dumper]([https://github.com/AlexLinov/Edge-Dumper](https://github.com/AlexLinov/Edge-Dumper)) and successfully extract the password.
+I clone a tool called [Edge-Dumper](https://github.com/AlexLinov/Edge-Dumper) and successfully extract the password.
 
 ```powershell
 *Evil-WinRM* PS C:\Users\jmorris.EC2AMAZ-RF8VAN5> .\edgedump.exe
